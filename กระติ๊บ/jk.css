@@ -1,0 +1,118 @@
+/* ฟอนต์ทั่วไป */
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Kanit', sans-serif;
+}
+
+body {
+  background-color: #FFF7E6;
+}
+
+/* ==== Navbar ==== */
+.navbar {
+  background-color: #FFD6CC;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 20px 0;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav-item {
+  color: white;
+  padding: 8px 20px;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+}
+
+.nav-item:hover {
+  background-color: #ffb2a1;
+}
+
+.nav-item.active {
+  background-color: #E4D0FF;
+  color: white;
+}
+
+/* ==== Content Section ==== */s
+.content {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 20px 10px;
+}
+
+/* ==== Image Gallery ==== */
+.image-gallery {
+  width: 280px;
+  background-color: #FFEAF0;
+  padding: 15px;
+  border-radius: 16px;
+  position: relative;
+}
+
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.image-grid img,
+.main-image img {
+  width: 50%;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.main-image {
+  grid-column: span 2;
+  margin-bottom: 10px;
+}
+
+/* Logo Circle */
+.logo-circle {
+  position: absolute;
+  top: 42%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.logo-circle img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  border: 4px solid white;
+  object-fit: cover;
+  box-shadow: 0 0 8px rgba(0,0,0,0.15);
+}
+
+.logo-circle .label {
+  margin-top: 8px;
+  background-color: #FADFE5;
+  color: #6B4B4B;
+  padding: 4px 16px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 16px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+/* ==== Text Box ==== */
+.text-content {
+  max-width: 500px;
+  background-color: white;
+  padding: 25px 30px;
+  border-radius: 20px;
+  font-size: 1.1rem;
+  color: #333;
+  line-height: 1.9;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
